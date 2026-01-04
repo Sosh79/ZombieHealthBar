@@ -1,0 +1,35 @@
+[h1]🧟‍♂️ Zombie Health Bar - Professional Edition 🧟‍♂️[/h1]
+
+Tired of not knowing how close a zombie is to dying? Want to add a professional, modern game feel to your server? 
+[b]Zombie Health Bar[/b] is the perfect solution!
+
+[h2]✨ Features ✨[/h2]
+
+[list]
+[*] [b]Floating Health Bar:[/b] A sleek, professional health bar appears directly above the zombie's head and follows their movement smoothly.
+[*] [b]Real-time Accuracy:[/b] Displays health percentage (%) and actual Hit Points (HP) with 100% accuracy
+[/list]
+
+[h2]📸 How it works?[/h2]
+Simply point your crosshair at a zombie from up to [b]50 meters[/b] away, and the health bar will reveal their status:
+[quote] [b]100% | 100 / 100 HP[/b] [/quote]
+
+[h2]🛠️ For Server Owners[/h2]
+[list]
+[*] Zero complex configuration required—just install and play.
+[*] Fully compatible with custom zombie mods.
+[/list]
+
+[h2]📜 Terms of Use[/h2]
+[list]
+[*] Allowed for use on all servers.
+[*] [b]Repacking is ALLOWED[/b] for server mod packs.
+[*] [b]Re-uploading is NOT ALLOWED[/b] as a standalone mod.
+[/list]
+
+[hr]
+
+[h2]🔥 Check out my other mods 🔥[/h2]
+[list]
+[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3626974644]VIPTeleport[/url] - Advanced teleportation system with a modern UI and robust admin panel.
+[/list]
